@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Debug Spring Boot backend",
+      "request": "launch",
+      "mainClass": "com.example.energy.EnergyDashboardApplication",
+      "projectName": "energy-dashboard"
+    }
+  ]
+}
